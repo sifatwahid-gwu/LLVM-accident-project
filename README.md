@@ -14,6 +14,10 @@ Collision-type classification and situation-report (sitrep) generation on the [`
 | `Benchmark_all_clips_3_models.ipynb` | Collision-type benchmark on all 2,027 real clips: GPT-4.1 vs Gemini 3.8 Flash vs Claude Sonnet 5.5 (Kaggle or Colab) |
 | `Benchmark_all_clips_3_models_colab.ipynb` | Same benchmark, Colab version that saves progress to Google Drive and resumes |
 
+## Annotation tool
+
+`annotation_tool.html` is a standalone browser tool for manually annotating accident clips. Open it in a browser, load the clip CSV and video folder, and export the annotations as CSV. It needs no server or install.
+
 ## Setup
 
 The notebooks were written for Google Colab / Kaggle. API keys are read from **Colab Secrets** (🔑) or **Kaggle Secrets**. Never paste a key into a notebook:
