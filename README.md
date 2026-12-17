@@ -20,8 +20,7 @@ Collision-type classification and situation-report (sitrep) generation on the [`
 
 ## Setup
 
-The notebooks were written for Google Colab / Kaggle. API keys are read from **Colab Secrets** (🔑) or **Kaggle Secrets**. Never paste a key into a notebook:
-
+The notebooks were written for Google Colab / Kaggle. API keys are read from **Colab Secrets** (🔑) or **Kaggle Secrets**. 
 - `OPENAI_API_KEY`
 - `GEMINI_KEY`
 - `ANTHROPIC_KEY`
